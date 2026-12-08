@@ -1,0 +1,20 @@
+{
+  "name": "fastmineru",
+  "package": "fastmineru",
+  "version": "1.0.0",
+  "title": "مكتبة fastmineru — مكتبة fastmineru للغة APL للغة APL",
+  "description": "مكتبة fastmineru للغة APL. كلمات عربية للغة APL تلف حزمة fastmineru.",
+  "entry": "fastmineru_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastmineru"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastmineru"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastmineru"
+}
